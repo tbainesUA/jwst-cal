@@ -1,12 +1,12 @@
 def test_package_import():
-    import niriss_cal
+    import jwst-cal
 
-    assert niriss_cal is not None
+    assert jwst-cal is not None
 
 
 def test_scientific_subpackages():
-    import niriss_cal.detector
-    import niriss_cal.soss.background
-    import niriss_cal.soss.spectroscopy
+    import jwst-cal.detector
+    import jwst-cal.niriss.soss.background
+    import jwst-cal.niriss.soss.spectroscopy
 
     assert True

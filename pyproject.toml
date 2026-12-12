@@ -1,7 +1,8 @@
+
 [project]
-name = "niriss-cal"
+name = "jwst-cal"
 version = "0.1.0"
-description = "Add your description here"
+description = "Scientific tools for JWST instrument calibration and analysis."
 readme = "README.md"
 authors = [
     { name = "Tyler Baines", email = "tbaines@stsci.edu" }
@@ -34,18 +35,15 @@ jwst = [
 requires = ["hatchling"]
 build-backend = "hatchling.build"
 
+[tool.hatch.build.targets.wheel]
+packages = ["src/jwst_cal"]
+
 [dependency-groups]
 dev = [
     "pytest>=9.2.0",
     "pytest-cov>=7.1.0",
     "ruff>=0.17.5",
 ]
-
-[tool.uv.workspace]
-members = [
-    "niriss-cal",
-]
-
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
