@@ -9,7 +9,13 @@ wheels/
 # Virtual environments
 .venv
 
+<<<<<<< HEAD
 # 
 *.csv
 
 script/
+=======
+*.csv
+
+/script
+>>>>>>> cbbee766f52be5b075a2faa23b51cce5f4b06fa3
